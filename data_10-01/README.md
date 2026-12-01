@@ -275,7 +275,7 @@ D : A
 
 ---
 
-# 재귀 호출
+# 1.재귀 호출
 
 ### 재귀 호출이란?
 
@@ -380,7 +380,7 @@ print('배열 합계 -->', arySum(ary, len(ary)-1))
 
 ### 피보나치 수 표현
 
-``python
+```python
 def fibo(n) :
    if n == 0 :
        return 0
